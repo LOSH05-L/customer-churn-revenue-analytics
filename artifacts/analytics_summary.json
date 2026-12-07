@@ -1,0 +1,110 @@
+{
+  "contract_summary": [
+    {
+      "contract_type": "Month-to-month",
+      "total_customers": 2754,
+      "churned_customers": 1556,
+      "churn_rate_pct": 56.5,
+      "lost_mrr_usd": 108821.87,
+      "total_mrr_usd": 188741.53
+    },
+    {
+      "contract_type": "One year",
+      "total_customers": 1262,
+      "churned_customers": 317,
+      "churn_rate_pct": 25.12,
+      "lost_mrr_usd": 23180.16,
+      "total_mrr_usd": 86925.97
+    },
+    {
+      "contract_type": "Two year",
+      "total_customers": 984,
+      "churned_customers": 74,
+      "churn_rate_pct": 7.52,
+      "lost_mrr_usd": 5313.51,
+      "total_mrr_usd": 67307.4
+    }
+  ],
+  "ticket_escalation": [
+    {
+      "ticket_bucket": "0 tickets",
+      "customers": 986,
+      "churn_rate_pct": 29.61,
+      "avg_usage_drop_pct": 28.2
+    },
+    {
+      "ticket_bucket": "1-2 tickets",
+      "customers": 2934,
+      "churn_rate_pct": 37.73,
+      "avg_usage_drop_pct": 28.4
+    },
+    {
+      "ticket_bucket": "3-4 tickets",
+      "customers": 960,
+      "churn_rate_pct": 50.31,
+      "avg_usage_drop_pct": 29.6
+    },
+    {
+      "ticket_bucket": "5+ tickets",
+      "customers": 120,
+      "churn_rate_pct": 54.17,
+      "avg_usage_drop_pct": 28.7
+    }
+  ],
+  "tenure_cohorts": [
+    {
+      "tenure_cohort": "01. 0-6m (Onboarding)",
+      "cohort_size": 636,
+      "retention_rate_pct": 35.53,
+      "avg_arpu_usd": 68.49
+    },
+    {
+      "tenure_cohort": "02. 7-12m (Growth)",
+      "cohort_size": 790,
+      "retention_rate_pct": 45.57,
+      "avg_arpu_usd": 69.42
+    },
+    {
+      "tenure_cohort": "03. 13-24m (Mature)",
+      "cohort_size": 1753,
+      "retention_rate_pct": 56.25,
+      "avg_arpu_usd": 68.67
+    },
+    {
+      "tenure_cohort": "04. 25m+ (Loyal)",
+      "cohort_size": 1821,
+      "retention_rate_pct": 81.33,
+      "avg_arpu_usd": 68.2
+    }
+  ],
+  "ab_summary_sql": [
+    {
+      "ab_group": "control",
+      "users": 2492,
+      "churned_users": 1081,
+      "churn_rate_pct": 43.38
+    },
+    {
+      "ab_group": "treatment",
+      "users": 2508,
+      "churned_users": 866,
+      "churn_rate_pct": 34.53
+    }
+  ],
+  "ab_z_test": {
+    "control_n": 2492,
+    "treatment_n": 2508,
+    "control_churn_pct": 43.38,
+    "treatment_churn_pct": 34.53,
+    "absolute_lift_pct": -8.85,
+    "z_stat": -6.416,
+    "p_value": 0.0,
+    "statistically_significant_95": true
+  },
+  "kpis": {
+    "total_customers": 5000,
+    "overall_churn_pct": 38.94,
+    "total_mrr_usd": 342974.9,
+    "lost_mrr_usd": 137315.54
+  }
+}
